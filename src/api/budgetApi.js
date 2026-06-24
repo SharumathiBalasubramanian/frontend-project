@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API =
-  "https://api-mockforge.onrender.com/api/databases/6a36251b9fce5eda40882759/resources/budget";
+  "https://api-mockforge.onrender.com/api/databases/6a3c1e8497d27af3f3c1de1a/resources/budget";
 
 export const getBudgets =
   async () => {

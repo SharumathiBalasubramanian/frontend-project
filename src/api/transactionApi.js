@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API =
-  "https://api-mockforge.onrender.com/api/databases/6a36238f9fce5eda408826a8/resources/transaction";
+  "https://api-mockforge.onrender.com/api/databases/6a3c1db897d27af3f3c1ddc4/resources/transaction";
 
 export const getTransactions =
   async () => {

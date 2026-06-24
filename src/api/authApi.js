@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const USER_API =
-  "https://api-mockforge.onrender.com/api/databases/6a3622d69fce5eda40882661/resources/users";
+  "https://api-mockforge.onrender.com/api/databases/6a3c1d3a97d27af3f3c1dda6/resources/user";
 
 export const getUsers =
   async () => {
